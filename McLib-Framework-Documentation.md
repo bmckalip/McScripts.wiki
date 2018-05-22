@@ -20,7 +20,7 @@ _W.I.P. Docs_
 
 4. Click your script's name in the module list, then go to Dependencies > Green Cross > Module Dependency 
 
-![image2](https://imgur.com/9Et1oXz)
+![image2](https://i.imgur.com/9Et1oXz.png?3)
 
 Select McLib, then click okay twice to save and exit your project settings.
 
