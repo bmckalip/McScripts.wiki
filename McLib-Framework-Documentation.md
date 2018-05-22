@@ -16,11 +16,11 @@ _W.I.P. Docs_
 2. Clone McLib to your project directory
 3. Open Project Settings > Modules, and import McLib directory as a module.
 
-![image1](https://i.imgur.com/9Et1oXz.png)
+![image1](https://i.imgur.com/9Et1oXz.png?3)
 
 4. Click your script's name in the module list, then go to Dependencies > Green Cross > Module Dependency 
 
-![image2](https://i.imgur.com/9Et1oXz.png?3)
+![image2](https://i.imgur.com/6y5WDYH.png)
 
 Select McLib, then click okay twice to save and exit your project settings.
 
