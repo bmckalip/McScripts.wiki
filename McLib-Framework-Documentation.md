@@ -15,11 +15,11 @@ _W.I.P. Docs_
 1. Open or create your DreamBot script project in Intellij
 2. Clone McLib to your project directory
 3. Open Project Settings > Modules, and import McLib directory as a module.
-![](https://imgur.com/9Et1oXz)
+![image1](https://imgur.com/9Et1oXz)
 4. Click your script's name in the module list, then go to Dependencies > Green Cross > Module Dependency 
-![](https://imgur.com/6y5WDYH)
+![image2](https://imgur.com/6y5WDYH)
 Select McLib, then click okay twice to save and exit your project settings.
-![](https://imgur.com/XrXotWG)
+![image3](https://imgur.com/XrXotWG)
 
 You should now be able to use McLib with `import com.bmc.mclib` and use it in conjunction with your current scripting workflow, and build jars normally.
 
