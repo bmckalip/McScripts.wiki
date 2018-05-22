@@ -1,5 +1,5 @@
 # McLib Framework Documentation
-W.I.P.
+_W.I.P. Docs_
 
 
 ## Getting started
@@ -7,6 +7,8 @@ W.I.P.
 There are two ways to install McLib. Each with pros and cons. Method 1 allows you to make many scripts in a streamlined fashion with an extra step when it comes time to 
 
 There are two ways to install this module. You can either install it in the same package as your script's entrypoint file location, which allows you to quickly upload to the SDN without any extra steps, or the second method where you can add McLib as a module in your project, create a module dependency on it from your script, which allows you to easily reuse that added package in other scripts you write. However, when it comes time to upload your script to the SDN, this comes at the cost of having to copy McLib to your script's package before compiling, because Dreambot doesn't support uploading project dependencies.
+
+## First Option (Quick and Dirty): _W.I.P. Docs_
 
 ## Second Option (Extensible setup):
 1. Clone McLib
@@ -20,7 +22,7 @@ You should now be able to use McLib with `import com.bmc.mclib` and use it in co
 
 Using module dependencies is clean, but comes with an extra step when it comes time to build for your SDN upload. Luckily, it's short and easy.
 
-1. W.I.P. Docs
+1. _W.I.P. Docs_
 
 
 
