@@ -1,8 +1,7 @@
-# McLib Framework Documentation
 _W.I.P. Docs_
 
 
-## Getting started
+# Getting started
 
 There are two ways to install McLib. Each with pros and cons. Method 1 allows you to make many scripts in a streamlined fashion with an extra step when it comes time to 
 
